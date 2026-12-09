@@ -149,5 +149,4 @@ The logic of the Storage API and of the payload parsers (default and
 SenseCAP) is ported from
 [ttn_client](https://github.com/angelnu/thethingsnetwork_python_client) (MIT,
 Angel Nunez Mencias), the library of the Home Assistant The Things Network
-integration. The Things Network and The Things Stack are trademarks of their
-owner.
+integration. The Things Network and The Things Stack, and their logos, are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by The Things Industries nor by that owner.

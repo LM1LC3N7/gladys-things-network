@@ -168,3 +168,4 @@
   dropped from the Discovery list.
 - **No scene trigger** (a LoRaWAN uplink is not an event Gladys needs here),
   so no `publishSceneEvent`.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = https://www.thethingsnetwork.org/assets/logos/ttn-horizontal.svg (header of thethingsnetwork.org, unmodified, top-right corner so the title stays visible). Site names no trademark owner (no terms/brand page: /terms is 404, footer only mentions LoRaWAN under license) so the notice says "their respective owner".

@@ -154,5 +154,4 @@ presque vide reste visible). Préférez un décodeur qui nomme
 La logique de l'API Storage et des décodeurs (par défaut et SenseCAP) est
 portée de [ttn_client](https://github.com/angelnu/thethingsnetwork_python_client)
 (MIT, Angel Nunez Mencias), la bibliothèque de l'intégration The Things
-Network de Home Assistant. The Things Network et The Things Stack sont des
-marques de leur propriétaire.
+Network de Home Assistant. The Things Network et The Things Stack, ainsi que leurs logos, sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec The Things Industries ni avec ce titulaire, et non approuvée par eux.
